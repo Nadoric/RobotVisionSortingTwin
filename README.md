@@ -102,3 +102,9 @@ dotnet run --project tests/Verify.csproj -c Release -- --platform-sender D:/Work
 ```
 
 本机管道验证应在正常 Windows 环境运行；限制命名管道或 TCP 回环访问的执行环境可能拒绝相关测试。
+
+## 开源许可证
+
+本项目的原创程序代码采用 [GNU 通用公共许可证第 3 版](LICENSE)，仅适用第 3 版，SPDX 标识为 `GPL-3.0-only`。
+
+第三方组件和资源继续适用各自的许可证。
